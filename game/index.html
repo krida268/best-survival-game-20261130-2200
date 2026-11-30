@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Hollow — a tiny survival game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #10160f;
+    overflow: hidden; font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    width: min(100vw, 177.78vh); height: min(100vh, 56.25vw);
+    image-rendering: auto; background: #1d2b1a; cursor: crosshair;
+    box-shadow: 0 0 60px rgba(0,0,0,.6);
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
